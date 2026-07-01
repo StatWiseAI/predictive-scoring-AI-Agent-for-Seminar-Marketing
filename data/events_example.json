@@ -1,0 +1,11 @@
+{
+  "topic": "HR-Management",
+  "format": "Seminar",
+  "price": 890,
+  "audience": ["HR Manager", "HR Business Partner", "L&D Manager"],
+  "location": "Frankfurt",
+  "date": "2025-09-15",
+  "duration_days": 2,
+  "online": false,
+  "description": "Two-day seminar on modern HR management practices, people analytics, and talent development for HR professionals in mid-sized and large companies."
+}
